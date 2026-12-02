@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+flash_backup/
+openwrt/
+*.bin
+*.trx
+*.ubifs
+*_decoded.xml
+*.log
+boot_log*.txt
